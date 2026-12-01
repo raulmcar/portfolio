@@ -1,4 +1,1 @@
-p {
-  max-width: 800px;
-  margin: 0 auto;
-}
+.texto { font-family: var(--serif); font-size: 1.35rem; line-height: 1.6; margin: 0; }

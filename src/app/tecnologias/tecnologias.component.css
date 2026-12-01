@@ -1,10 +1,16 @@
-.tech-icon {
-  width: 50px;
-  height: 50px;
-  object-fit: contain;
-  transition: transform 0.3s ease;
+dl { margin: 0; }
+dl div {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: .25rem 1rem;
+  padding-block: .9rem;
+  border-bottom: 1px solid var(--linea);
 }
+dl div:first-child { padding-top: 0; }
+dl div:last-child { border-bottom: 0; }
+dt { color: var(--suave); }
+dd { margin: 0; font-family: var(--serif); font-size: 1.25rem; }
 
-.tech-icon:hover {
-  transform: scale(1.2);
+@media (max-width: 480px) {
+  dl div { grid-template-columns: minmax(0, 1fr); }
 }
